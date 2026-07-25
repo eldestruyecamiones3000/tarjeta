@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>William — Reloj de regreso</title>
+<meta name="description" content="Carta de presentación de William con un estilo oscuro de fantasía isekai, inspirado en Diamond is Unbreakable">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120c26">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:wght@400;500;600;700&family=Jura:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="screentone" aria-hidden="true"></div>
+<div class="stars" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="moon" aria-hidden="true"></div>
+<div class="halo halo-a" aria-hidden="true"></div>
+<div class="halo halo-b" aria-hidden="true"></div>
+<div class="particles" id="particles" aria-hidden="true"></div>
+<div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+<header class="hero">
+  <svg class="speedburst" viewBox="0 0 800 800" aria-hidden="true">
+    <g class="speedburst-lines"></g>
+  </svg>
+  <span class="part-label">PART 8 · さらば黄金の風、そして新たな旅へ</span>
+  <span class="eyebrow">— BIZARRE ADVENTURE —</span>
+  <h1 data-text="WILLIAM">WILLIAM</h1>
+  <p class="sub">El stand del regreso, la historia que no termina</p>
+  <div class="manga-strip" aria-hidden="true">
+    <span>YAAAAA</span><span>DA</span><span>YAAAAA</span><span>DA</span><span>YAAAAA</span>
+  </div>
+</header>
+
+<main class="showcase">
+  <section class="stand-stage reveal" aria-label="Stand principal de William">
+    <span class="corner corner-tl" aria-hidden="true"></span>
+    <span class="corner corner-br" aria-hidden="true"></span>
+    <span class="panel-tab">STAND 「THE RETURN」</span>
+    <div class="stand-orb">
+      <div class="gem3d">
+        <div class="facet facet-1"></div>
+        <div class="facet facet-2"></div>
+        <div class="facet facet-3"></div>
+        <div class="facet facet-4"></div>
+      </div>
+      <div class="orb-ring orb-ring-a"></div>
+      <div class="orb-ring orb-ring-b"></div>
+      <div class="orb-flare" aria-hidden="true"></div>
+    </div>
+
+    <div class="stand-copy">
+      <span class="stand-tag">STAND</span>
+      <h2>「THE RETURN」<small class="stand-jp">ザ・リターン</small></h2>
+      <p class="stand-navi"><span>破壊力</span> A · <span>スピード</span> A · <span>射程距離</span> C · <span>持続力</span> A · <span>精密動作性</span> B</p>
+      <p>
+        Un poder que resurge en cada escena, desafiando el tiempo con un estilo imposible
+        y una presencia que nunca acepta quedarse quieta.
+      </p>
+    </div>
+  </section>
+
+  <section class="profile-card reveal" aria-label="Tarjeta de presentación de William">
+    <span class="panel-tab panel-tab--alt">CHARACTER FILE</span>
+    <div class="card-top">
+      <div class="avatar">
+        <img src="william.jpg" alt="Retrato de William" onerror="this.parentElement.classList.add('avatar--empty'); this.remove();" />
+      </div>
+      <div class="id-block">
+        <p class="id-name">William</p>
+        <span class="id-level">Stand: The Return · Nivel 12</span>
+      </div>
+    </div>
+
+    <div class="card-body">
+      <p class="bio">
+        En una historia donde el tiempo se vuelve un enemigo, <strong>William</strong>
+        aparece como un personaje fuera de lugar: <strong>12 años</strong>, fan de los
+        <strong>videojuegos</strong> y del <strong>anime</strong>, con una fuerza que los
+        deja volver a empezar. Cada intento es una nueva pose. Cada derrota, una escena aún mejor.
+      </p>
+
+      <p class="section-label">STAND PARAMETERS</p>
+
+      <div class="radar-wrap">
+        <svg class="radar" viewBox="0 0 300 300" role="img" aria-label="Gráfico de parámetros del Stand: Poder A, Velocidad A, Alcance C, Persistencia A, Precisión B">
+          <polygon class="radar-grid" points="150.0,136.4 170.5,151.3 162.7,175.5 137.3,175.5 129.5,151.3" />
+          <polygon class="radar-grid" points="150.0,114.8 191.1,144.7 175.4,192.9 124.6,192.9 108.9,144.7" />
+          <polygon class="radar-grid" points="150.0,93.2 211.6,138.0 188.1,210.4 111.9,210.4 88.4,138.0" />
+          <polygon class="radar-grid" points="150.0,71.6 232.2,131.3 200.8,227.9 99.2,227.9 67.8,131.3" />
+          <polygon class="radar-grid radar-grid-outer" points="150.0,50.0 252.7,124.6 213.5,245.4 86.5,245.4 47.3,124.6" />
+
+          <line class="radar-axis" x1="150" y1="158" x2="150.0" y2="50.0" />
+          <line class="radar-axis" x1="150" y1="158" x2="252.7" y2="124.6" />
+          <line class="radar-axis" x1="150" y1="158" x2="213.5" y2="245.4" />
+          <line class="radar-axis" x1="150" y1="158" x2="86.5" y2="245.4" />
+          <line class="radar-axis" x1="150" y1="158" x2="47.3" y2="124.6" />
+
+          <polygon class="radar-data" points="150.0,50.0 247.6,126.3 188.1,210.4 89.7,241.0 67.8,131.3" />
+
+          <circle class="radar-dot" cx="150.0" cy="50.0" r="5" />
+          <circle class="radar-dot" cx="247.6" cy="126.3" r="5" />
+          <circle class="radar-dot" cx="188.1" cy="210.4" r="5" />
+          <circle class="radar-dot" cx="89.7" cy="241.0" r="5" />
+          <circle class="radar-dot" cx="67.8" cy="131.3" r="5" />
+
+          <text class="radar-label" x="150.0" y="14" text-anchor="middle">PODER <tspan class="radar-grade">A</tspan></text>
+          <text class="radar-label" x="285.1" y="110" text-anchor="start">VELOCIDAD <tspan class="radar-grade">A</tspan></text>
+          <text class="radar-label" x="233.5" y="278" text-anchor="middle">ALCANCE <tspan class="radar-grade">C</tspan></text>
+          <text class="radar-label" x="66.5" y="278" text-anchor="middle">PERSISTENCIA <tspan class="radar-grade">A</tspan></text>
+          <text class="radar-label" x="14.9" y="110" text-anchor="end">PRECISIÓN <tspan class="radar-grade">B</tspan></text>
+        </svg>
+      </div>
+
+      <p class="section-label">Skills</p>
+      <div class="badges">
+        <div class="badge" tabindex="0" data-shout="ORA!"><span class="ico">🕹️</span> Stand gamer</div>
+        <div class="badge" tabindex="0" data-shout="WRYYY!"><span class="ico">🌙</span> Anime aura</div>
+        <div class="badge" tabindex="0" data-shout="MUDA!"><span class="ico">✨</span> Re-start</div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="side-stack" aria-label="Panel narrativo">
+    <div class="panel panel-story reveal">
+      <span class="panel-tab panel-tab--small">NARRATIVE</span>
+      <p class="panel-kicker">Narración</p>
+      <h2>Un destino demasiado extraño</h2>
+      <p>
+        El tiempo no solo gira: se repite como una pose final. Cada intento se vuelve una escena,
+        cada escena una prueba de estilo.
+      </p>
+    </div>
+
+    <div class="panel reveal">
+      <span class="panel-tab panel-tab--small">CHAPTERS</span>
+      <p class="panel-kicker">Capítulos</p>
+      <ul class="chapter-list">
+        <li><span>01</span> La primera caída</li>
+        <li><span>02</span> El recuerdo despierta</li>
+        <li><span>03</span> El estilo del retorno</li>
+      </ul>
+    </div>
+
+    <div class="panel panel-quote reveal">
+      <span class="panel-tab panel-tab--small">BRAND</span>
+      <p class="panel-kicker">Marca</p>
+      <div class="mark-line">Bizarre</div>
+      <div class="mark-line">Adventure</div>
+      <div class="mark-line">Infinite</div>
+    </div>
+  </aside>
+</main>
+
+<div class="tbc" aria-hidden="true">
+  <span class="tbc-text">TO BE CONTINUED</span>
+  <span class="tbc-arrow">➤</span>
+</div>
+
+<footer>
+  <span class="footer-diamond" aria-hidden="true">◆</span>
+  Fin del capítulo · la historia sigue en otra pose
+  <span class="footer-diamond" aria-hidden="true">◆</span>
+</footer>
+
+<p class="next-episode">次回 「新たなる開始」 お楽しみに — <em>Próximo capítulo: "Un nuevo comienzo", no se lo pierdan</em></p>
+
+<div class="jojo-sfx sfx-a" aria-hidden="true">ゴゴゴゴ</div>
+<div class="jojo-sfx sfx-b" aria-hidden="true">ドララララ</div>
+<div class="jojo-sfx sfx-c" aria-hidden="true">キラキラ</div>
+<div class="jojo-sfx sfx-d" aria-hidden="true">メメタァ</div>
+<div class="jojo-sfx sfx-e" aria-hidden="true">ウリィィ</div>
+
+<div class="cameo cameo-a">
+  <div class="cameo-inner">
+    <img src="josuke.png" alt="Josuke Higashikata" onerror="this.closest('.cameo').style.display='none';" />
+  </div>
+</div>
+<div class="cameo cameo-b">
+  <div class="cameo-inner">
+    <img src="kira.png" alt="Yoshikage Kira" onerror="this.closest('.cameo').style.display='none';" />
+  </div>
+</div>
+
+<audio id="bgm" loop preload="none">
+  <source src="theme.mp3" type="audio/mpeg">
+</audio>
+
+<button id="bgmToggle" class="bgm-toggle" type="button" aria-pressed="false" aria-label="Reproducir música de fondo">
+  <span class="bgm-icon" aria-hidden="true">♪</span>
+  <span class="bgm-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+</button>
+
+<script>
+(function(){
+  var reduceMotion = window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Inclinación 3D interactiva en las tarjetas */
+  if(!reduceMotion){
+    var tiltEls = document.querySelectorAll('.stand-stage, .profile-card, .panel');
+
+    tiltEls.forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var rect = card.getBoundingClientRect();
+        var x = e.clientX - rect.left;
+        var y = e.clientY - rect.top;
+        var rotY = ((x - rect.width / 2) / (rect.width / 2)) * 9;
+        var rotX = -((y - rect.height / 2) / (rect.height / 2)) * 9;
+
+        card.style.transform =
+          'perspective(900px) rotateX(' + rotX + 'deg) rotateY(' + rotY + 'deg)';
+
+        card.style.setProperty('--mx', (x / rect.width * 100) + '%');
+        card.style.setProperty('--my', (y / rect.height * 100) + '%');
+      });
+
+      card.addEventListener('pointerleave', function(){
+        card.style.transform = '';
+        card.style.removeProperty('--mx');
+        card.style.removeProperty('--my');
+      });
+    });
+  }
+
+  /* Revelado al hacer scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+
+  if(reduceMotion){
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  } else if('IntersectionObserver' in window){
+    var revealObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold:.18, rootMargin:'0px 0px -60px 0px' });
+
+    revealEls.forEach(function(el){ revealObserver.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  }
+
+  /* Parallax por scroll (luna y halos) */
+  if(!reduceMotion){
+    var ticking = false;
+
+    function updateParallax(){
+      var px = Math.min(window.scrollY * 0.18, 90);
+      document.documentElement.style.setProperty('--px', px + 'px');
+      ticking = false;
+    }
+
+    updateParallax();
+
+    window.addEventListener('scroll', function(){
+      if(!ticking){
+        requestAnimationFrame(updateParallax);
+        ticking = true;
+      }
+    }, { passive:true });
+  }
+
+  /* Partículas flotantes (usando fragment para minimizar reflow) */
+  var field = document.getElementById('particles');
+
+  if(field && !reduceMotion){
+    var colors = ['var(--gold)', 'var(--pink)', 'var(--cyan)', 'var(--violet)'];
+    var count = window.innerWidth < 700 ? 12 : 24;
+    var frag = document.createDocumentFragment();
+
+    for(var i = 0; i < count; i++){
+      var p = document.createElement('span');
+      var size = (Math.random() * 3 + 2).toFixed(1);
+      var color = colors[i % colors.length];
+
+      p.className = 'particle';
+      p.style.left = (Math.random() * 100) + '%';
+      p.style.top = (Math.random() * 100) + '%';
+      p.style.width = size + 'px';
+      p.style.height = size + 'px';
+      p.style.setProperty('--pcolor', color);
+      p.style.animationDelay = (Math.random() * 9) + 's';
+      p.style.animationDuration = (7 + Math.random() * 9) + 's';
+
+      frag.appendChild(p);
+    }
+    field.appendChild(frag);
+  }
+
+  /* Destellos de diamante estilo manga (chispas de 4 puntas) */
+  var sparkleField = document.getElementById('sparkles');
+
+  if(sparkleField && !reduceMotion){
+    var sparkleCount = window.innerWidth < 700 ? 6 : 11;
+    var sfrag = document.createDocumentFragment();
+    var svgNS = 'http://www.w3.org/2000/svg';
+
+    for(var s = 0; s < sparkleCount; s++){
+      var star = document.createElementNS(svgNS, 'svg');
+      star.setAttribute('class', 'sparkle');
+      star.setAttribute('viewBox', '0 0 40 40');
+      star.style.left = (Math.random() * 100) + '%';
+      star.style.top = (Math.random() * 100) + '%';
+      var scale = (Math.random() * 0.7 + 0.5).toFixed(2);
+      star.style.setProperty('--sscale', scale);
+      star.style.animationDelay = (Math.random() * 6) + 's';
+      star.style.animationDuration = (3.5 + Math.random() * 3) + 's';
+
+      var path = document.createElementNS(svgNS, 'path');
+      path.setAttribute('d', 'M20 0 C21 14 26 19 40 20 C26 21 21 26 20 40 C19 26 14 21 0 20 C14 19 19 14 20 0 Z');
+      star.appendChild(path);
+      sfrag.appendChild(star);
+    }
+    sparkleField.appendChild(sfrag);
+  }
+
+  /* Música de fondo: play/pause manual (el navegador exige un clic) */
+  var bgm = document.getElementById('bgm');
+  var bgmBtn = document.getElementById('bgmToggle');
+
+  if(bgm && bgmBtn){
+    bgm.volume = 0.5;
+
+    bgmBtn.addEventListener('click', function(){
+      if(bgm.paused){
+        bgm.play().catch(function(){
+          bgmBtn.classList.add('bgm-toggle--error');
+          bgmBtn.setAttribute('aria-label', 'No se encontró el archivo de audio');
+        });
+      } else {
+        bgm.pause();
+      }
+    });
+
+    bgm.addEventListener('play', function(){
+      bgmBtn.classList.add('is-playing');
+      bgmBtn.setAttribute('aria-pressed', 'true');
+      bgmBtn.setAttribute('aria-label', 'Pausar música de fondo');
+    });
+
+    bgm.addEventListener('pause', function(){
+      bgmBtn.classList.remove('is-playing');
+      bgmBtn.setAttribute('aria-pressed', 'false');
+      bgmBtn.setAttribute('aria-label', 'Reproducir música de fondo');
+    });
+  }
+
+  /* Gritos estilo JoJo al pasar el cursor por los badges */
+  var shoutBadges = document.querySelectorAll('.badge[data-shout]');
+
+  shoutBadges.forEach(function(badge){
+    badge.addEventListener('pointerenter', function(){
+      if(badge.querySelector('.shout-pop')) return;
+      var pop = document.createElement('span');
+      pop.className = 'shout-pop';
+      pop.textContent = badge.getAttribute('data-shout');
+      badge.appendChild(pop);
+      pop.addEventListener('animationend', function(){ pop.remove(); });
+    });
+  });
+
+  /* Líneas de velocidad manga detrás del título */
+  var burst = document.querySelector('.speedburst-lines');
+
+  if(burst){
+    var svgNS2 = 'http://www.w3.org/2000/svg';
+    var lineCount = 48;
+    var bfrag = document.createDocumentFragment();
+
+    for(var l = 0; l < lineCount; l++){
+      var angle = (360 / lineCount) * l;
+      var len = 260 + (l % 3) * 40;
+      var line = document.createElementNS(svgNS2, 'line');
+      line.setAttribute('x1', 400);
+      line.setAttribute('y1', 400);
+      line.setAttribute('x2', 400 + len);
+      line.setAttribute('y2', 400);
+      line.setAttribute('transform', 'rotate(' + angle + ' 400 400)');
+      bfrag.appendChild(line);
+    }
+    burst.appendChild(bfrag);
+  }
+})();
+</script>
+
+</body>
+</html>
